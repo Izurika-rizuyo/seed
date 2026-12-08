@@ -2,11 +2,19 @@
   "format": 1,
   "repo": "Izurika-rizuyo/seed",
   "latest": {
-    "version": "0.3.6",
-    "build": "20261208.154842",
-    "notes": "«Проверить обновления» видит новую версию сразу после выхода: Seed обходит пятиминутный кэш GitHub и больше не получает прошлый канал или ошибку подписи в первые минуты после публикации",
+    "version": "0.3.7",
+    "build": "20261208.155507",
+    "notes": "«Проверить обновления» видит новую версию сразу после выхода: Seed читает канал через API GitHub, а копию raw.githubusercontent.com, которая отстаёт на несколько минут, берёт только если API недоступен (исправление из 0.3.6 этот кэш не обходило)",
     "apply": "restart",
     "changelog": [
+      {
+        "version": "0.3.7",
+        "date": "2026-12-08",
+        "apply": "restart",
+        "items": [
+          "«Проверить обновления» видит новую версию сразу после выхода: Seed читает канал через API GitHub, а копию raw.githubusercontent.com, которая отстаёт на несколько минут, берёт только если API недоступен (исправление из 0.3.6 этот кэш не обходило)"
+        ]
+      },
       {
         "version": "0.3.6",
         "date": "2026-12-08",
@@ -108,49 +116,37 @@
           "Буфер вопросов сгруппирован по приложениям и экранам, повторы спрятаны под основным вопросом, ответ из базы можно вернуть в работу",
           "Исправлено: запись, найденная повторно на другом экране, не появлялась в «Почему» этого экрана; над выбором агента в Базе было написано «[object Object]»"
         ]
-      },
-      {
-        "version": "0.2.29",
-        "date": "2026-11-19",
-        "apply": "restart",
-        "items": [
-          "Исправлено: синхронизация через GitHub заполняла диск — git обрывался посреди долгого скачивания, оставлял недокачанный пакет и начинал заново; теперь скачивание прерывается, только если передача встала, а остатки прерванных команд убираются",
-          "Правки уходят в GitHub пачками: серия изменений — один коммит и одна отправка; сопряжение устройств и «Синхронизировать» уходят сразу, после сбоя повтор идёт с растущей паузой",
-          "Seed сам сжимает клон репозитория (раз в час и полностью раз в неделю, если хватает места); фоновое обслуживание git выключено",
-          "Если на диске свободно меньше 1 ГБ, синхронизация встаёт на паузу с понятным сообщением и продолжается сама, когда место освободится",
-          "Журнал этого устройства можно пересобрать, если в него писали два процесса сразу"
-        ]
       }
     ],
-    "publishedAt": "2026-12-08T12:49:19.415Z",
+    "publishedAt": "2026-12-08T12:56:04.184Z",
     "shell": {
       "electron": "44.9.3"
     },
     "assets": {
       "darwin-arm64": {
         "update": {
-          "name": "Seed-update-0.3.6-20261208.154740-darwin-arm64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.6/Seed-update-0.3.6-20261208.154740-darwin-arm64.seedupdate",
-          "sha256": "8371f359b3fffd1d266cb69f3853accfb81cb2be956e2f601519f78c38b31175",
-          "size": 65303443,
-          "build": "20261208.154740"
+          "name": "Seed-update-0.3.7-20261208.155404-darwin-arm64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.7/Seed-update-0.3.7-20261208.155404-darwin-arm64.seedupdate",
+          "sha256": "c336ed3207f9294ff3621a310d3f56e384ccdad839c58686c6d41847cf810e63",
+          "size": 65304152,
+          "build": "20261208.155404"
         },
         "installer": {
-          "name": "Seed-0.3.6-mac-arm64.dmg",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.6/Seed-0.3.6-mac-arm64.dmg"
+          "name": "Seed-0.3.7-mac-arm64.dmg",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.7/Seed-0.3.7-mac-arm64.dmg"
         }
       },
       "win32-x64": {
         "update": {
-          "name": "Seed-update-0.3.6-20261208.154842-win32-x64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.6/Seed-update-0.3.6-20261208.154842-win32-x64.seedupdate",
-          "sha256": "a6a8637bca7b7355cac0b58427c1e5ec8e075585f87061f882500ef5f85b7b60",
-          "size": 60743645,
-          "build": "20261208.154842"
+          "name": "Seed-update-0.3.7-20261208.155507-win32-x64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.7/Seed-update-0.3.7-20261208.155507-win32-x64.seedupdate",
+          "sha256": "6dce3e93756998d88eb5f62c95a287ba26c9511300c9b4da909416335452a861",
+          "size": 60744746,
+          "build": "20261208.155507"
         },
         "installer": {
-          "name": "Seed-Setup-0.3.6-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.6/Seed-Setup-0.3.6-win-x64.exe"
+          "name": "Seed-Setup-0.3.7-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.7/Seed-Setup-0.3.7-win-x64.exe"
         }
       }
     }
