@@ -2,11 +2,20 @@
   "format": 1,
   "repo": "Izurika-rizuyo/seed",
   "latest": {
-    "version": "0.3.4",
-    "build": "20261208.151717",
-    "notes": "Antigravity на Windows ставится, даже когда файлы заняты: перед заменой Seed останавливает процессы Antigravity из папки агента, а файл, который ещё проверяет антивирус, переносит повторно до 45 секунд\nОшибка установки на Windows называет шаг, на котором она случилась (загрузка, распаковка, замена файлов)",
+    "version": "0.3.5",
+    "build": "20261208.153852",
+    "notes": "Antigravity на Windows: пока идёт установка, Seed больше не запускает файлы агента при каждом обновлении экрана «Агенты» — установка не спорит сама с собой за занятые файлы\nSeed на Windows больше не запускает сервер Antigravity только ради номера версии: версия берётся из установленного архива, лишние процессы не висят",
     "apply": "restart",
     "changelog": [
+      {
+        "version": "0.3.5",
+        "date": "2026-12-08",
+        "apply": "restart",
+        "items": [
+          "Antigravity на Windows: пока идёт установка, Seed больше не запускает файлы агента при каждом обновлении экрана «Агенты» — установка не спорит сама с собой за занятые файлы",
+          "Seed на Windows больше не запускает сервер Antigravity только ради номера версии: версия берётся из установленного архива, лишние процессы не висят"
+        ]
+      },
       {
         "version": "0.3.4",
         "date": "2026-12-08",
@@ -113,48 +122,37 @@
           "Исправлено: запущенный разбор не появлялся в «Прогонах» и у него не было кнопки «Открыть сессию» — Seed уходил в рабочую область раньше, чем страница успевала связать прогон с сессией",
           "«По таблице маршрутов» показывает, какой агент и какая модель сейчас выбраны, а подсказка объясняет, что режим подтверждений берётся из роли «Писатель» в «Командах»"
         ]
-      },
-      {
-        "version": "0.2.27",
-        "date": "2026-11-19",
-        "apply": "restart",
-        "items": [
-          "Разбор документов читает по важности: сначала переписка и созвоны с клиентом, потом источники и ТЗ, рабочие документы, архивы и выгрузки — последними; одинаковые документы и фрагменты читаются один раз",
-          "Кандидатов от подагентов сводит сам Seed: проверяет цитаты, склеивает одинаковые факты и записывает бесспорные; сильной модели остаются только спорные группы",
-          "Режим «До победы»: разбор идёт раундами по 1,5 млн символов, пока непрочитанное не кончится; Seed помнит прочитанное, и остановившийся разбор продолжается с места",
-          "Прогон разбора можно отозвать: его записи снимаются, а прочитанное им снова считается непрочитанным"
-        ]
       }
     ],
-    "publishedAt": "2026-12-08T12:23:02.476Z",
+    "publishedAt": "2026-12-08T12:39:28.738Z",
     "shell": {
       "electron": "44.9.3"
     },
     "assets": {
       "darwin-arm64": {
         "update": {
-          "name": "Seed-update-0.3.4-20261208.151611-darwin-arm64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.4/Seed-update-0.3.4-20261208.151611-darwin-arm64.seedupdate",
-          "sha256": "5b64754b18fe41e18c2687636ef0f47b827b6b8d46c1778e10925ae6d53c153f",
-          "size": 65304497,
-          "build": "20261208.151611"
+          "name": "Seed-update-0.3.5-20261208.153749-darwin-arm64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.5/Seed-update-0.3.5-20261208.153749-darwin-arm64.seedupdate",
+          "sha256": "8874a643bd8a2e11803f282a4f0ed99ec1aa3ff8a7a4753a718cf0660cd5c1d9",
+          "size": 65303246,
+          "build": "20261208.153749"
         },
         "installer": {
-          "name": "Seed-0.3.4-mac-arm64.dmg",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.4/Seed-0.3.4-mac-arm64.dmg"
+          "name": "Seed-0.3.5-mac-arm64.dmg",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.5/Seed-0.3.5-mac-arm64.dmg"
         }
       },
       "win32-x64": {
         "update": {
-          "name": "Seed-update-0.3.4-20261208.151717-win32-x64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.4/Seed-update-0.3.4-20261208.151717-win32-x64.seedupdate",
-          "sha256": "8c7c2e567ae789162a0ca7912327602f316ca721ca4f005ef70dcdb441a00d7e",
-          "size": 60745355,
-          "build": "20261208.151717"
+          "name": "Seed-update-0.3.5-20261208.153852-win32-x64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.5/Seed-update-0.3.5-20261208.153852-win32-x64.seedupdate",
+          "sha256": "278dd77b9a2520f1127b5499e59ea51b39a19de2db26c3ed3aaada9f3ded8de3",
+          "size": 60743884,
+          "build": "20261208.153852"
         },
         "installer": {
-          "name": "Seed-Setup-0.3.4-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.4/Seed-Setup-0.3.4-win-x64.exe"
+          "name": "Seed-Setup-0.3.5-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.5/Seed-Setup-0.3.5-win-x64.exe"
         }
       }
     }
