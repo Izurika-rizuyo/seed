@@ -2,11 +2,19 @@
   "format": 1,
   "repo": "Izurika-rizuyo/seed",
   "latest": {
-    "version": "0.3.7",
-    "build": "20261208.155507",
-    "notes": "«Проверить обновления» видит новую версию сразу после выхода: Seed читает канал через API GitHub, а копию raw.githubusercontent.com, которая отстаёт на несколько минут, берёт только если API недоступен (исправление из 0.3.6 этот кэш не обходило)",
+    "version": "0.3.8",
+    "build": "20261208.160454",
+    "notes": "Antigravity: когда Google не обслуживает ваш регион («User location is not supported»), Seed объясняет это по-русски — в чате и в статусе подключения — вместо английской ошибки сервера",
     "apply": "restart",
     "changelog": [
+      {
+        "version": "0.3.8",
+        "date": "2026-12-08",
+        "apply": "restart",
+        "items": [
+          "Antigravity: когда Google не обслуживает ваш регион («User location is not supported»), Seed объясняет это по-русски — в чате и в статусе подключения — вместо английской ошибки сервера"
+        ]
+      },
       {
         "version": "0.3.7",
         "date": "2026-12-08",
@@ -103,50 +111,37 @@
           "Новая страница Workflow «Storybook»: собранный Storybook проекта открывается прямо в Seed; компоненты на холсте и в Базе ведут к своей истории",
           "Навыки storybook и figma-context обновлены под HTML-кит и запись в Figma"
         ]
-      },
-      {
-        "version": "0.2.30",
-        "date": "2026-11-19",
-        "apply": "restart",
-        "items": [
-          "«Почему» на холсте читается по-новому: сверху суть экрана в двух-трёх строках, затем «Нужно решить», «Действует» по блокам экрана и «Как менялось» (было → стало); запись — одна строка, текст, цитата и переход к документу открываются по клику",
-          "В Базе новый шаг «Порядок в базе»: записи переводятся на русский (цитаты остаются дословными, исходные слова сохраняются), для каждого экрана пишется суть с разбивкой по блокам, открытые вопросы сверяются с уже решённым — отвеченные закрываются со ссылкой на запись, повторы сворачиваются",
-          "Новый разбор документов сразу пишет записи на русском",
-          "Противоречие показывает обе стороны рядом; «Верно левое» или «Верно правое» записывает ваше решение на экраны, «Спросить клиента» отправляет вопрос в пул клиенту",
-          "Буфер вопросов сгруппирован по приложениям и экранам, повторы спрятаны под основным вопросом, ответ из базы можно вернуть в работу",
-          "Исправлено: запись, найденная повторно на другом экране, не появлялась в «Почему» этого экрана; над выбором агента в Базе было написано «[object Object]»"
-        ]
       }
     ],
-    "publishedAt": "2026-12-08T12:56:04.184Z",
+    "publishedAt": "2026-12-08T13:12:03.637Z",
     "shell": {
       "electron": "44.9.3"
     },
     "assets": {
       "darwin-arm64": {
         "update": {
-          "name": "Seed-update-0.3.7-20261208.155404-darwin-arm64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.7/Seed-update-0.3.7-20261208.155404-darwin-arm64.seedupdate",
-          "sha256": "c336ed3207f9294ff3621a310d3f56e384ccdad839c58686c6d41847cf810e63",
-          "size": 65304152,
-          "build": "20261208.155404"
+          "name": "Seed-update-0.3.8-20261208.160327-darwin-arm64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.8/Seed-update-0.3.8-20261208.160327-darwin-arm64.seedupdate",
+          "sha256": "e56bd67b8d7a5662c2ba23edf4ad2a8f62ba1d87f481ba23a13115f280272809",
+          "size": 65307450,
+          "build": "20261208.160327"
         },
         "installer": {
-          "name": "Seed-0.3.7-mac-arm64.dmg",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.7/Seed-0.3.7-mac-arm64.dmg"
+          "name": "Seed-0.3.8-mac-arm64.dmg",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.8/Seed-0.3.8-mac-arm64.dmg"
         }
       },
       "win32-x64": {
         "update": {
-          "name": "Seed-update-0.3.7-20261208.155507-win32-x64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.7/Seed-update-0.3.7-20261208.155507-win32-x64.seedupdate",
-          "sha256": "6dce3e93756998d88eb5f62c95a287ba26c9511300c9b4da909416335452a861",
-          "size": 60744746,
-          "build": "20261208.155507"
+          "name": "Seed-update-0.3.8-20261208.160454-win32-x64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.8/Seed-update-0.3.8-20261208.160454-win32-x64.seedupdate",
+          "sha256": "38dd2d859e2f3069fc45d183330c76ae02af4c011662907c7ba6b3e0af007185",
+          "size": 60748652,
+          "build": "20261208.160454"
         },
         "installer": {
-          "name": "Seed-Setup-0.3.7-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.7/Seed-Setup-0.3.7-win-x64.exe"
+          "name": "Seed-Setup-0.3.8-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.8/Seed-Setup-0.3.8-win-x64.exe"
         }
       }
     }
