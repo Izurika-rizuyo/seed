@@ -2,11 +2,20 @@
   "format": 1,
   "repo": "Izurika-rizuyo/seed",
   "latest": {
-    "version": "0.3.1",
-    "build": "20261207.140432",
-    "notes": "Ядро Seed больше не остаётся выключенным после сбоя: приложение само запускает его снова на том же адресе и обновляет окно — вместо вечного «Нет связи с локальным ядром»\nНеобработанная ошибка в фоновой задаче (синхронизация, плагин, агент) записывается в журнал и не останавливает ядро\nПричина остановки ядра пишется в журнал; если ядро останавливается раз за разом, Seed сообщает об этом и показывает, где журнал",
+    "version": "0.3.2",
+    "build": "20261208.142508",
+    "notes": "Antigravity устанавливается на Windows (x64 и ARM): Seed скачивает официальную сборку Google вместо ошибки «установка для этой системы не поддерживается»\nClaude Code: процесс, оставшийся от прошлого ответа, останавливается перед новым сообщением — один чат больше не пишут два процесса сразу; шаги после конца ответа сразу получают отказ вместо повторяющихся ошибок",
     "apply": "restart",
     "changelog": [
+      {
+        "version": "0.3.2",
+        "date": "2026-12-08",
+        "apply": "restart",
+        "items": [
+          "Antigravity устанавливается на Windows (x64 и ARM): Seed скачивает официальную сборку Google вместо ошибки «установка для этой системы не поддерживается»",
+          "Claude Code: процесс, оставшийся от прошлого ответа, останавливается перед новым сообщением — один чат больше не пишут два процесса сразу; шаги после конца ответа сразу получают отказ вместо повторяющихся ошибок"
+        ]
+      },
       {
         "version": "0.3.1",
         "date": "2026-12-07",
@@ -116,47 +125,37 @@
           "Перед запуском разбора «База» предупреждает: агент спрашивает подтверждение каждой записи, без ответа за 5 минут останавливается; режим чата «Править автоматически» снимает вопросы",
           "Задача разбора называет все пакеты прогона, а не первые 40; агенту сказано обходиться без команд терминала"
         ]
-      },
-      {
-        "version": "0.2.24",
-        "date": "2026-11-18",
-        "apply": "restart",
-        "items": [
-          "Исправлено: сессия, которую плагин запускает со страницы без своего чата (например, разбор документов с «Базы» Workflow), теперь сразу открывается в рабочей области",
-          "У прогона разбора на «Базе» — кнопка «Открыть сессию»; подпись прогона — «пакетов · символов»",
-          "Плагины могут снова открыть начатую ими сессию: hub.agent.show(chatId)"
-        ]
       }
     ],
-    "publishedAt": "2026-12-07T11:05:30.628Z",
+    "publishedAt": "2026-12-08T11:40:08.018Z",
     "shell": {
       "electron": "44.9.3"
     },
     "assets": {
       "darwin-arm64": {
         "update": {
-          "name": "Seed-update-0.3.1-20261207.140414-darwin-arm64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.1/Seed-update-0.3.1-20261207.140414-darwin-arm64.seedupdate",
-          "sha256": "3f95f18c616a91f836115f55b196aebdc6f9e015bde120955cc3c9d1b17261be",
-          "size": 65298339,
-          "build": "20261207.140414"
+          "name": "Seed-update-0.3.2-20261208.142347-darwin-arm64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.2/Seed-update-0.3.2-20261208.142347-darwin-arm64.seedupdate",
+          "sha256": "c7523a5351fe4b27550a8e7ea4a8d3b01ac299cc9fb4a3a4bc9841b38171eece",
+          "size": 65304586,
+          "build": "20261208.142347"
         },
         "installer": {
-          "name": "Seed-0.3.1-mac-arm64.dmg",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.1/Seed-0.3.1-mac-arm64.dmg"
+          "name": "Seed-0.3.2-mac-arm64.dmg",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.2/Seed-0.3.2-mac-arm64.dmg"
         }
       },
       "win32-x64": {
         "update": {
-          "name": "Seed-update-0.3.1-20261207.140432-win32-x64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.1/Seed-update-0.3.1-20261207.140432-win32-x64.seedupdate",
-          "sha256": "1dbfa99b2d9bba7e8eb20ca23b023344a76b5327bff6999441ff5221190dcc62",
-          "size": 60739400,
-          "build": "20261207.140432"
+          "name": "Seed-update-0.3.2-20261208.142508-win32-x64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.2/Seed-update-0.3.2-20261208.142508-win32-x64.seedupdate",
+          "sha256": "cf7e17278c5fee9577352476a44ee8f5b5bd310217affce18bddddbc7ee5a023",
+          "size": 60749089,
+          "build": "20261208.142508"
         },
         "installer": {
-          "name": "Seed-Setup-0.3.1-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.1/Seed-Setup-0.3.1-win-x64.exe"
+          "name": "Seed-Setup-0.3.2-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.2/Seed-Setup-0.3.2-win-x64.exe"
         }
       }
     }
