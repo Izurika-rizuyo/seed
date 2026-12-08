@@ -2,11 +2,19 @@
   "format": 1,
   "repo": "Izurika-rizuyo/seed",
   "latest": {
-    "version": "0.3.5",
-    "build": "20261208.153852",
-    "notes": "Antigravity на Windows: пока идёт установка, Seed больше не запускает файлы агента при каждом обновлении экрана «Агенты» — установка не спорит сама с собой за занятые файлы\nSeed на Windows больше не запускает сервер Antigravity только ради номера версии: версия берётся из установленного архива, лишние процессы не висят",
+    "version": "0.3.6",
+    "build": "20261208.154842",
+    "notes": "«Проверить обновления» видит новую версию сразу после выхода: Seed обходит пятиминутный кэш GitHub и больше не получает прошлый канал или ошибку подписи в первые минуты после публикации",
     "apply": "restart",
     "changelog": [
+      {
+        "version": "0.3.6",
+        "date": "2026-12-08",
+        "apply": "restart",
+        "items": [
+          "«Проверить обновления» видит новую версию сразу после выхода: Seed обходит пятиминутный кэш GitHub и больше не получает прошлый канал или ошибку подписи в первые минуты после публикации"
+        ]
+      },
       {
         "version": "0.3.5",
         "date": "2026-12-08",
@@ -112,47 +120,37 @@
           "Если на диске свободно меньше 1 ГБ, синхронизация встаёт на паузу с понятным сообщением и продолжается сама, когда место освободится",
           "Журнал этого устройства можно пересобрать, если в него писали два процесса сразу"
         ]
-      },
-      {
-        "version": "0.2.28",
-        "date": "2026-11-19",
-        "apply": "restart",
-        "items": [
-          "Исправлено: «Оценить» на «Базе» удаляло папки прогонов, которые ещё шли, и агент оставался без пакетов; теперь папки идущих прогонов не трогаются, а из остальных остаются три самых свежих",
-          "Исправлено: запущенный разбор не появлялся в «Прогонах» и у него не было кнопки «Открыть сессию» — Seed уходил в рабочую область раньше, чем страница успевала связать прогон с сессией",
-          "«По таблице маршрутов» показывает, какой агент и какая модель сейчас выбраны, а подсказка объясняет, что режим подтверждений берётся из роли «Писатель» в «Командах»"
-        ]
       }
     ],
-    "publishedAt": "2026-12-08T12:39:28.738Z",
+    "publishedAt": "2026-12-08T12:49:19.415Z",
     "shell": {
       "electron": "44.9.3"
     },
     "assets": {
       "darwin-arm64": {
         "update": {
-          "name": "Seed-update-0.3.5-20261208.153749-darwin-arm64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.5/Seed-update-0.3.5-20261208.153749-darwin-arm64.seedupdate",
-          "sha256": "8874a643bd8a2e11803f282a4f0ed99ec1aa3ff8a7a4753a718cf0660cd5c1d9",
-          "size": 65303246,
-          "build": "20261208.153749"
+          "name": "Seed-update-0.3.6-20261208.154740-darwin-arm64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.6/Seed-update-0.3.6-20261208.154740-darwin-arm64.seedupdate",
+          "sha256": "8371f359b3fffd1d266cb69f3853accfb81cb2be956e2f601519f78c38b31175",
+          "size": 65303443,
+          "build": "20261208.154740"
         },
         "installer": {
-          "name": "Seed-0.3.5-mac-arm64.dmg",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.5/Seed-0.3.5-mac-arm64.dmg"
+          "name": "Seed-0.3.6-mac-arm64.dmg",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.6/Seed-0.3.6-mac-arm64.dmg"
         }
       },
       "win32-x64": {
         "update": {
-          "name": "Seed-update-0.3.5-20261208.153852-win32-x64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.5/Seed-update-0.3.5-20261208.153852-win32-x64.seedupdate",
-          "sha256": "278dd77b9a2520f1127b5499e59ea51b39a19de2db26c3ed3aaada9f3ded8de3",
-          "size": 60743884,
-          "build": "20261208.153852"
+          "name": "Seed-update-0.3.6-20261208.154842-win32-x64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.6/Seed-update-0.3.6-20261208.154842-win32-x64.seedupdate",
+          "sha256": "a6a8637bca7b7355cac0b58427c1e5ec8e075585f87061f882500ef5f85b7b60",
+          "size": 60743645,
+          "build": "20261208.154842"
         },
         "installer": {
-          "name": "Seed-Setup-0.3.5-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.5/Seed-Setup-0.3.5-win-x64.exe"
+          "name": "Seed-Setup-0.3.6-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.3.6/Seed-Setup-0.3.6-win-x64.exe"
         }
       }
     }
