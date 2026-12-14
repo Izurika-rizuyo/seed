@@ -2,11 +2,21 @@
   "format": 1,
   "repo": "Izurika-rizuyo/seed",
   "latest": {
-    "version": "0.4.0",
-    "build": "20261215.015216",
-    "notes": "Боковая панель показывает, что вышло обновление: плашка с текущей и новой версией над карточкой проекта, по нажатию открываются «Обновления». Плашка остаётся, даже если уведомление сверху скрыто\nПосле установки обновления плашка напоминает о перезапуске\nSeed проверяет обновления раз в день и без перезапуска приложения; если проверка не удалась, повторяет её через час\nДиктовка в чате работает в приложении на Windows и Mac: речь на русском и английском распознаётся на вашем компьютере. При первом нажатии на микрофон Seed предложит скачать модель (247 МБ). Нужна установка свежего установщика Seed поверх текущей версии: обновление внутри приложения доступ к микрофон",
+    "version": "0.4.1",
+    "build": "20261215.024235",
+    "notes": "Seed обновляет себя целиком, вместе с самим приложением: скачивать и запускать установщик вручную больше не нужно. Если новая версия меняет приложение, кнопка «Перезапустить и обновить» закроет Seed, заменит его и откроет снова\nСтарое приложение тоже обновится само: после этого обновления Seed предложит «Осталось обновить само приложение Seed» — так включается и диктовка\nНа Mac, если новая версия не запустилась, Seed сам вернёт прежнюю",
     "apply": "restart",
     "changelog": [
+      {
+        "version": "0.4.1",
+        "date": "2026-12-15",
+        "apply": "restart",
+        "items": [
+          "Seed обновляет себя целиком, вместе с самим приложением: скачивать и запускать установщик вручную больше не нужно. Если новая версия меняет приложение, кнопка «Перезапустить и обновить» закроет Seed, заменит его и откроет снова",
+          "Старое приложение тоже обновится само: после этого обновления Seed предложит «Осталось обновить само приложение Seed» — так включается и диктовка",
+          "На Mac, если новая версия не запустилась, Seed сам вернёт прежнюю"
+        ]
+      },
       {
         "version": "0.4.0",
         "date": "2026-12-15",
@@ -92,46 +102,57 @@
           "Antigravity на Windows: повторная установка или обновление больше не падает с «Отказано в доступе», когда прежний agy_acp_server.exe занят — новый файл ставится рядом, старый убирается при следующей установке",
           "Журнал установки на Windows читается: ошибки PowerShell больше не превращаются в нечитаемые символы"
         ]
-      },
-      {
-        "version": "0.3.2",
-        "date": "2026-12-08",
-        "apply": "restart",
-        "items": [
-          "Antigravity устанавливается на Windows (x64 и ARM): Seed скачивает официальную сборку Google вместо ошибки «установка для этой системы не поддерживается»",
-          "Claude Code: процесс, оставшийся от прошлого ответа, останавливается перед новым сообщением — один чат больше не пишут два процесса сразу; шаги после конца ответа сразу получают отказ вместо повторяющихся ошибок"
-        ]
       }
     ],
-    "publishedAt": "2026-12-14T22:59:41.952Z",
+    "publishedAt": "2026-12-14T23:49:01.700Z",
     "shell": {
       "electron": "44.9.3"
     },
     "assets": {
       "darwin-arm64": {
         "update": {
-          "name": "Seed-update-0.4.0-20261215.015121-darwin-arm64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.0/Seed-update-0.4.0-20261215.015121-darwin-arm64.seedupdate",
-          "sha256": "300582f66446c913267f04b53f9554bf8ce13303dcb9cb701af10e699d2f4dd3",
-          "size": 75868007,
-          "build": "20261215.015121"
+          "name": "Seed-update-0.4.1-20261215.024217-darwin-arm64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.1/Seed-update-0.4.1-20261215.024217-darwin-arm64.seedupdate",
+          "sha256": "d20c7d26311abfc24f66bd445b68c0b26e20dc532b3b59a426eb546318ed0658",
+          "size": 75861403,
+          "build": "20261215.024217"
         },
         "installer": {
-          "name": "Seed-0.4.0-mac-arm64.dmg",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.0/Seed-0.4.0-mac-arm64.dmg"
+          "name": "Seed-0.4.1-mac-arm64.dmg",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.1/Seed-0.4.1-mac-arm64.dmg"
+        },
+        "full": {
+          "name": "Seed-0.4.1-mac-arm64.zip",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.1/Seed-0.4.1-mac-arm64.zip",
+          "sha256": "56b1efeae0c2232cf5bbfa9b4144b42f7a7f890902a7da695a95fe601ea92105",
+          "size": 158042137,
+          "shell": {
+            "electron": "44.9.3",
+            "id": "47d8ceeb59537ea94cf8b12cf53d94b9"
+          }
         }
       },
       "win32-x64": {
         "update": {
-          "name": "Seed-update-0.4.0-20261215.015216-win32-x64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.0/Seed-update-0.4.0-20261215.015216-win32-x64.seedupdate",
-          "sha256": "9533b583b7aeafb83be13a840e814c1ce476d8914a82e11d40822faed4503097",
-          "size": 69943995,
-          "build": "20261215.015216"
+          "name": "Seed-update-0.4.1-20261215.024235-win32-x64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.1/Seed-update-0.4.1-20261215.024235-win32-x64.seedupdate",
+          "sha256": "9e055eed4e6aed4e72c0d19e33d9cd9c804e4014cff1aefb587c34bed44792c3",
+          "size": 69938084,
+          "build": "20261215.024235"
         },
         "installer": {
-          "name": "Seed-Setup-0.4.0-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.0/Seed-Setup-0.4.0-win-x64.exe"
+          "name": "Seed-Setup-0.4.1-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.1/Seed-Setup-0.4.1-win-x64.exe"
+        },
+        "full": {
+          "name": "Seed-Setup-0.4.1-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.1/Seed-Setup-0.4.1-win-x64.exe",
+          "sha256": "e1e6d235d68cc941b518ca27e313fa6baa8db6f5dcaf733d52a7aa49d538f7c9",
+          "size": 144176456,
+          "shell": {
+            "electron": "44.9.3",
+            "id": "47d8ceeb59537ea94cf8b12cf53d94b9"
+          }
         }
       }
     }
