@@ -2,11 +2,19 @@
   "format": 1,
   "repo": "Izurika-rizuyo/seed",
   "latest": {
-    "version": "0.4.11",
-    "build": "20261215.031848",
-    "notes": "Windows: пока Seed заменяет себя, на экране его собственное окно обновления: версии, полоса прогресса и шаги «Закрываю Seed → Устанавливаю → Проверяю файлы → Запускаю». Окно закрывается, когда новая версия открылась. Раньше установка шла без окна, а Seed, открытый в это время с ярлыка, выдавал ошибк\nWindows: после замены Seed проверяет, что все файлы на месте, и при необходимости повторяет установку; если и это не помогло, открывает установщик с окном",
+    "version": "0.4.12",
+    "build": "20261215.120831",
+    "notes": "Чат больше не застревает с ошибкой «История занята другой записью». Если Seed закрылся или перезапустился прямо во время сохранения чата, на диске оставалась метка незавершённой записи, и все следующие сообщения отклонялись, пока её не удалить вручную. Теперь такая метка снимается сама через минуту.",
     "apply": "restart",
     "changelog": [
+      {
+        "version": "0.4.12",
+        "date": "2026-12-15",
+        "apply": "restart",
+        "items": [
+          "Чат больше не застревает с ошибкой «История занята другой записью». Если Seed закрылся или перезапустился прямо во время сохранения чата, на диске оставалась метка незавершённой записи, и все следующие сообщения отклонялись, пока её не удалить вручную. Теперь такая метка снимается сама через минуту."
+        ]
+      },
       {
         "version": "0.4.11",
         "date": "2026-12-15",
@@ -93,39 +101,30 @@
           "Antigravity на Windows: пока идёт установка, Seed больше не запускает файлы агента при каждом обновлении экрана «Агенты» — установка не спорит сама с собой за занятые файлы",
           "Seed на Windows больше не запускает сервер Antigravity только ради номера версии: версия берётся из установленного архива, лишние процессы не висят"
         ]
-      },
-      {
-        "version": "0.3.4",
-        "date": "2026-12-08",
-        "apply": "restart",
-        "items": [
-          "Antigravity на Windows ставится, даже когда файлы заняты: перед заменой Seed останавливает процессы Antigravity из папки агента, а файл, который ещё проверяет антивирус, переносит повторно до 45 секунд",
-          "Ошибка установки на Windows называет шаг, на котором она случилась (загрузка, распаковка, замена файлов)"
-        ]
       }
     ],
-    "publishedAt": "2026-12-15T00:31:02.291Z",
+    "publishedAt": "2026-12-15T09:09:00.559Z",
     "shell": {
       "electron": "44.9.3"
     },
     "assets": {
       "darwin-arm64": {
         "update": {
-          "name": "Seed-update-0.4.11-20261215.031810-darwin-arm64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.11/Seed-update-0.4.11-20261215.031810-darwin-arm64.seedupdate",
-          "sha256": "c72eecee7dde8b963c044cfb88435e32c4f2be5df016cfba3c0e6f444e15721b",
-          "size": 75870534,
-          "build": "20261215.031810"
+          "name": "Seed-update-0.4.12-20261215.120806-darwin-arm64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.12/Seed-update-0.4.12-20261215.120806-darwin-arm64.seedupdate",
+          "sha256": "02fca778d414b8d1cc6e60f6fdd35dadcca195beb3e457fc0ee1850008fd83c3",
+          "size": 75868242,
+          "build": "20261215.120806"
         },
         "installer": {
-          "name": "Seed-0.4.11-mac-arm64.dmg",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.11/Seed-0.4.11-mac-arm64.dmg"
+          "name": "Seed-0.4.12-mac-arm64.dmg",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.12/Seed-0.4.12-mac-arm64.dmg"
         },
         "full": {
-          "name": "Seed-0.4.11-mac-arm64.zip",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.11/Seed-0.4.11-mac-arm64.zip",
-          "sha256": "06afdeedb47eecbcc511af1cfb6714386724630facc6e08b02c9d559da31adf4",
-          "size": 158045087,
+          "name": "Seed-0.4.12-mac-arm64.zip",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.12/Seed-0.4.12-mac-arm64.zip",
+          "sha256": "a2c3dbc032d70ec4e1ecd29071ad7c75868377289604e3d11d69990011ad62c5",
+          "size": 158045474,
           "shell": {
             "electron": "44.9.3",
             "id": "47d8ceeb59537ea94cf8b12cf53d94b9",
@@ -135,21 +134,21 @@
       },
       "win32-x64": {
         "update": {
-          "name": "Seed-update-0.4.11-20261215.031848-win32-x64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.11/Seed-update-0.4.11-20261215.031848-win32-x64.seedupdate",
-          "sha256": "dba2aa81589455007a3057300954359a6ad5aecd743eb4570adee847ef8cdddb",
-          "size": 69944289,
-          "build": "20261215.031848"
+          "name": "Seed-update-0.4.12-20261215.120831-win32-x64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.12/Seed-update-0.4.12-20261215.120831-win32-x64.seedupdate",
+          "sha256": "e9ed8faaa49f2fe03c9f658dca9b43dddb72258891f8cac228e0232d4d4e957c",
+          "size": 69939957,
+          "build": "20261215.120831"
         },
         "installer": {
-          "name": "Seed-Setup-0.4.11-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.11/Seed-Setup-0.4.11-win-x64.exe"
+          "name": "Seed-Setup-0.4.12-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.12/Seed-Setup-0.4.12-win-x64.exe"
         },
         "full": {
-          "name": "Seed-Setup-0.4.11-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.11/Seed-Setup-0.4.11-win-x64.exe",
-          "sha256": "d29056cd0f21d077c181cd7f79e6e115d5f66404d0b7e30992e8ac8da68cd4f6",
-          "size": 144179592,
+          "name": "Seed-Setup-0.4.12-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.12/Seed-Setup-0.4.12-win-x64.exe",
+          "sha256": "cc2c929da78358964344be8ea4cfb04804059efb0f05da17c83f83067d10edf7",
+          "size": 144180025,
           "shell": {
             "electron": "44.9.3",
             "id": "47d8ceeb59537ea94cf8b12cf53d94b9",
