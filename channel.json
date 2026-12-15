@@ -2,11 +2,20 @@
   "format": 1,
   "repo": "Izurika-rizuyo/seed",
   "latest": {
-    "version": "0.4.1",
-    "build": "20261215.024235",
-    "notes": "Seed обновляет себя целиком, вместе с самим приложением: скачивать и запускать установщик вручную больше не нужно. Если новая версия меняет приложение, кнопка «Перезапустить и обновить» закроет Seed, заменит его и откроет снова\nСтарое приложение тоже обновится само: после этого обновления Seed предложит «Осталось обновить само приложение Seed» — так включается и диктовка\nНа Mac, если новая версия не запустилась, Seed сам вернёт прежнюю",
+    "version": "0.4.11",
+    "build": "20261215.031848",
+    "notes": "Windows: пока Seed заменяет себя, на экране его собственное окно обновления: версии, полоса прогресса и шаги «Закрываю Seed → Устанавливаю → Проверяю файлы → Запускаю». Окно закрывается, когда новая версия открылась. Раньше установка шла без окна, а Seed, открытый в это время с ярлыка, выдавал ошибк\nWindows: после замены Seed проверяет, что все файлы на месте, и при необходимости повторяет установку; если и это не помогло, открывает установщик с окном",
     "apply": "restart",
     "changelog": [
+      {
+        "version": "0.4.11",
+        "date": "2026-12-15",
+        "apply": "restart",
+        "items": [
+          "Windows: пока Seed заменяет себя, на экране его собственное окно обновления: версии, полоса прогресса и шаги «Закрываю Seed → Устанавливаю → Проверяю файлы → Запускаю». Окно закрывается, когда новая версия открылась. Раньше установка шла без окна, а Seed, открытый в это время с ярлыка, выдавал ошибк",
+          "Windows: после замены Seed проверяет, что все файлы на месте, и при необходимости повторяет установку; если и это не помогло, открывает установщик с окном"
+        ]
+      },
       {
         "version": "0.4.1",
         "date": "2026-12-15",
@@ -93,65 +102,58 @@
           "Antigravity на Windows ставится, даже когда файлы заняты: перед заменой Seed останавливает процессы Antigravity из папки агента, а файл, который ещё проверяет антивирус, переносит повторно до 45 секунд",
           "Ошибка установки на Windows называет шаг, на котором она случилась (загрузка, распаковка, замена файлов)"
         ]
-      },
-      {
-        "version": "0.3.3",
-        "date": "2026-12-08",
-        "apply": "restart",
-        "items": [
-          "Antigravity на Windows: повторная установка или обновление больше не падает с «Отказано в доступе», когда прежний agy_acp_server.exe занят — новый файл ставится рядом, старый убирается при следующей установке",
-          "Журнал установки на Windows читается: ошибки PowerShell больше не превращаются в нечитаемые символы"
-        ]
       }
     ],
-    "publishedAt": "2026-12-14T23:49:01.700Z",
+    "publishedAt": "2026-12-15T00:31:02.291Z",
     "shell": {
       "electron": "44.9.3"
     },
     "assets": {
       "darwin-arm64": {
         "update": {
-          "name": "Seed-update-0.4.1-20261215.024217-darwin-arm64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.1/Seed-update-0.4.1-20261215.024217-darwin-arm64.seedupdate",
-          "sha256": "d20c7d26311abfc24f66bd445b68c0b26e20dc532b3b59a426eb546318ed0658",
-          "size": 75861403,
-          "build": "20261215.024217"
+          "name": "Seed-update-0.4.11-20261215.031810-darwin-arm64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.11/Seed-update-0.4.11-20261215.031810-darwin-arm64.seedupdate",
+          "sha256": "c72eecee7dde8b963c044cfb88435e32c4f2be5df016cfba3c0e6f444e15721b",
+          "size": 75870534,
+          "build": "20261215.031810"
         },
         "installer": {
-          "name": "Seed-0.4.1-mac-arm64.dmg",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.1/Seed-0.4.1-mac-arm64.dmg"
+          "name": "Seed-0.4.11-mac-arm64.dmg",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.11/Seed-0.4.11-mac-arm64.dmg"
         },
         "full": {
-          "name": "Seed-0.4.1-mac-arm64.zip",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.1/Seed-0.4.1-mac-arm64.zip",
-          "sha256": "56b1efeae0c2232cf5bbfa9b4144b42f7a7f890902a7da695a95fe601ea92105",
-          "size": 158042137,
+          "name": "Seed-0.4.11-mac-arm64.zip",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.11/Seed-0.4.11-mac-arm64.zip",
+          "sha256": "06afdeedb47eecbcc511af1cfb6714386724630facc6e08b02c9d559da31adf4",
+          "size": 158045087,
           "shell": {
             "electron": "44.9.3",
-            "id": "47d8ceeb59537ea94cf8b12cf53d94b9"
+            "id": "47d8ceeb59537ea94cf8b12cf53d94b9",
+            "files": 11597
           }
         }
       },
       "win32-x64": {
         "update": {
-          "name": "Seed-update-0.4.1-20261215.024235-win32-x64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.1/Seed-update-0.4.1-20261215.024235-win32-x64.seedupdate",
-          "sha256": "9e055eed4e6aed4e72c0d19e33d9cd9c804e4014cff1aefb587c34bed44792c3",
-          "size": 69938084,
-          "build": "20261215.024235"
+          "name": "Seed-update-0.4.11-20261215.031848-win32-x64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.11/Seed-update-0.4.11-20261215.031848-win32-x64.seedupdate",
+          "sha256": "dba2aa81589455007a3057300954359a6ad5aecd743eb4570adee847ef8cdddb",
+          "size": 69944289,
+          "build": "20261215.031848"
         },
         "installer": {
-          "name": "Seed-Setup-0.4.1-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.1/Seed-Setup-0.4.1-win-x64.exe"
+          "name": "Seed-Setup-0.4.11-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.11/Seed-Setup-0.4.11-win-x64.exe"
         },
         "full": {
-          "name": "Seed-Setup-0.4.1-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.1/Seed-Setup-0.4.1-win-x64.exe",
-          "sha256": "e1e6d235d68cc941b518ca27e313fa6baa8db6f5dcaf733d52a7aa49d538f7c9",
-          "size": 144176456,
+          "name": "Seed-Setup-0.4.11-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.4.11/Seed-Setup-0.4.11-win-x64.exe",
+          "sha256": "d29056cd0f21d077c181cd7f79e6e115d5f66404d0b7e30992e8ac8da68cd4f6",
+          "size": 144179592,
           "shell": {
             "electron": "44.9.3",
-            "id": "47d8ceeb59537ea94cf8b12cf53d94b9"
+            "id": "47d8ceeb59537ea94cf8b12cf53d94b9",
+            "files": 11598
           }
         }
       }
