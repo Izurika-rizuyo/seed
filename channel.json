@@ -2,11 +2,20 @@
   "format": 1,
   "repo": "Izurika-rizuyo/seed",
   "latest": {
-    "version": "0.5.11",
-    "build": "20261216.201311",
-    "notes": "Antigravity на Windows больше не открывает окно cmd на каждую свою команду. Он и раньше трудился на совесть, но доказывать это стопкой чёрных окон на экране было необязательно: теперь его команды выполняются в собственной скрытой консоли\nОбновление на Windows больше не падает с EBUSY: Seed перестал пытаться удалить папку, в которой сам же и сидел. Раньше выручал только перезапуск — проверенное средство, но мы предпочитаем, чтобы обновление просто работало\nДлинный чат, к которому вы вернулись, открывается там, где вы его оставили, а не с самого первого «Привет». Были в конце — окажетесь в конце, даже если агент успел что-то дописать, пока вы отлучались\nКарточка входа агента на Обзоре больше не прячется под соседним виджетом: ячейка чата растёт под неё, а соседи вежливо сдвигаются вниз",
+    "version": "0.5.12",
+    "build": "20261216.204536",
+    "notes": "Обновление больше не замирает на «100 %» с видом, будто всё уже случилось. После загрузки Seed честно говорит, чем занят: распаковывает, проверяет файлы, готовит установку. А загрузку, которая встала, заканчивает понятной ошибкой, а не вечным ожиданием\nCodex на Windows больше не открывает окно консоли на каждый свой шаг. Его запускалка из npm считала, что лишнее чёрное окно никому не помешает; Seed с этим не согласен и теперь запускает Codex сам, скрыто, вместе со всеми его командами",
     "apply": "restart",
     "changelog": [
+      {
+        "version": "0.5.12",
+        "date": "2026-12-16",
+        "apply": "restart",
+        "items": [
+          "Обновление больше не замирает на «100 %» с видом, будто всё уже случилось. После загрузки Seed честно говорит, чем занят: распаковывает, проверяет файлы, готовит установку. А загрузку, которая встала, заканчивает понятной ошибкой, а не вечным ожиданием",
+          "Codex на Windows больше не открывает окно консоли на каждый свой шаг. Его запускалка из npm считала, что лишнее чёрное окно никому не помешает; Seed с этим не согласен и теперь запускает Codex сам, скрыто, вместе со всеми его командами"
+        ]
+      },
       {
         "version": "0.5.11",
         "date": "2026-12-16",
@@ -113,38 +122,30 @@
           "Antigravity: временный сбой при получении списка моделей больше не оставляет одну Gemini 3.8 Flash — сохраняется прежний список",
           "Antigravity: предел тишины 5 минут вместо 90 секунд (модель думает молча); при падении сервера в ошибке видна его причина; рядом с версией агента — тариф, который видит Google"
         ]
-      },
-      {
-        "version": "0.3.8",
-        "date": "2026-12-08",
-        "apply": "restart",
-        "items": [
-          "Antigravity: когда Google не обслуживает ваш регион («User location is not supported»), Seed объясняет это по-русски — в чате и в статусе подключения — вместо английской ошибки сервера"
-        ]
       }
     ],
-    "publishedAt": "2026-12-16T17:13:39.459Z",
+    "publishedAt": "2026-12-16T17:46:06.988Z",
     "shell": {
       "electron": "44.9.3"
     },
     "assets": {
       "darwin-arm64": {
         "update": {
-          "name": "Seed-update-0.5.11-20261216.201248-darwin-arm64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.11/Seed-update-0.5.11-20261216.201248-darwin-arm64.seedupdate",
-          "sha256": "d078ab9886c643a2ec7ca237c94a4029c5debfb0ad8d2b4a6f3ff8326b6f7098",
-          "size": 75846074,
-          "build": "20261216.201248"
+          "name": "Seed-update-0.5.12-20261216.204514-darwin-arm64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.12/Seed-update-0.5.12-20261216.204514-darwin-arm64.seedupdate",
+          "sha256": "e2dd6acaa94b887de08892f5d892377fdb91b406022176a5e0ce0890f753a2d2",
+          "size": 75847577,
+          "build": "20261216.204514"
         },
         "installer": {
-          "name": "Seed-0.5.11-mac-arm64.dmg",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.11/Seed-0.5.11-mac-arm64.dmg"
+          "name": "Seed-0.5.12-mac-arm64.dmg",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.12/Seed-0.5.12-mac-arm64.dmg"
         },
         "full": {
-          "name": "Seed-0.5.11-mac-arm64.zip",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.11/Seed-0.5.11-mac-arm64.zip",
-          "sha256": "57bbf0d21549132b98c5e215597d85de7686132751dab5ac29e28626b69a118a",
-          "size": 158019937,
+          "name": "Seed-0.5.12-mac-arm64.zip",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.12/Seed-0.5.12-mac-arm64.zip",
+          "sha256": "3e413537e1647c4270579e65071c88772896f06afb532a4cfda710aea1fbef4b",
+          "size": 158022525,
           "shell": {
             "electron": "44.9.3",
             "id": "256f7c4e51f8b5bf7145eb54fdeaf45b",
@@ -154,21 +155,21 @@
       },
       "win32-x64": {
         "update": {
-          "name": "Seed-update-0.5.11-20261216.201311-win32-x64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.11/Seed-update-0.5.11-20261216.201311-win32-x64.seedupdate",
-          "sha256": "acc1a50f7fda615344322e4be5b929a27fe75dd232087eb25b92198d50e24f4f",
-          "size": 69911634,
-          "build": "20261216.201311"
+          "name": "Seed-update-0.5.12-20261216.204536-win32-x64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.12/Seed-update-0.5.12-20261216.204536-win32-x64.seedupdate",
+          "sha256": "9b202fa45ed0d7118ade7831df55c9c4aa0af4c4c4c9679a682b6991f8901878",
+          "size": 69919803,
+          "build": "20261216.204536"
         },
         "installer": {
-          "name": "Seed-Setup-0.5.11-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.11/Seed-Setup-0.5.11-win-x64.exe"
+          "name": "Seed-Setup-0.5.12-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.12/Seed-Setup-0.5.12-win-x64.exe"
         },
         "full": {
-          "name": "Seed-Setup-0.5.11-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.11/Seed-Setup-0.5.11-win-x64.exe",
-          "sha256": "2576b840447c306ac43f3c4b3186282522c81c4cc941f936788af5f1ba2accf7",
-          "size": 144140213,
+          "name": "Seed-Setup-0.5.12-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.12/Seed-Setup-0.5.12-win-x64.exe",
+          "sha256": "98544b883f49c7f25aa7ea60408985763f14f3cca56e62dbf0cd1cfd75185270",
+          "size": 144142664,
           "shell": {
             "electron": "44.9.3",
             "id": "256f7c4e51f8b5bf7145eb54fdeaf45b",
