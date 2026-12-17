@@ -2,11 +2,21 @@
   "format": 1,
   "repo": "Izurika-rizuyo/seed",
   "latest": {
-    "version": "0.5.22",
-    "build": "20261217.173541",
-    "notes": "Синхронизация перестала пересылать всю историю шагов агента после каждого его действия: у каждого шага теперь свой номер, и в журнал уходит только новый шаг, сотни байт вместо мегабайт. Репозиторий синхронизации PeerShard рос на полгигабайта в день в основном из-за этого. После обновления история ка\nНа GitHub Seed больше не складывает старые записи журнала в пакеты: там каждая запись оставалась в истории дважды и ничего не сжималось. Уже лежащие пакеты читаются как раньше; в облачной папке всё по-прежнему\nНовое устройство при подключении к репозиторию синхронизации скачивает только его текущее состояние, без истории, — для PeerShard около 4 ГБ вместо 7,3\nЕсли одно изменение в синхронизации больше 256 КБ, Seed пишет об этом в журнал и в статус синхронизации, чтобы следующий такой «пожиратель места» нашёлся сразу, а не по размеру репозитория",
+    "version": "0.5.23",
+    "build": "20261217.180449",
+    "notes": "Проект, перенесённый на Windows, раскладывается целиком. Раньше Seed спотыкался о первый файл с двоеточием в имени (номера узлов Figma вроде «5321:7592») и бросал раскладку на полпути — на ноутбуке оказывалась половина файлов. Теперь такие файлы честно перечислены в статусе синхронизации («Не создан\nФайлы, разложенные до обрыва, больше не отправляются обратно как новые: Seed узнаёт в них текущую версию и не гонит тысячи копий в репозиторий синхронизации\nЭкран плагина, файлы которого ещё не пришли с другого устройства, говорит об этом словами, а не показывает загадочное «blob:sha256:…»",
     "apply": "restart",
     "changelog": [
+      {
+        "version": "0.5.23",
+        "date": "2026-12-17",
+        "apply": "restart",
+        "items": [
+          "Проект, перенесённый на Windows, раскладывается целиком. Раньше Seed спотыкался о первый файл с двоеточием в имени (номера узлов Figma вроде «5321:7592») и бросал раскладку на полпути — на ноутбуке оказывалась половина файлов. Теперь такие файлы честно перечислены в статусе синхронизации («Не создан",
+          "Файлы, разложенные до обрыва, больше не отправляются обратно как новые: Seed узнаёт в них текущую версию и не гонит тысячи копий в репозиторий синхронизации",
+          "Экран плагина, файлы которого ещё не пришли с другого устройства, говорит об этом словами, а не показывает загадочное «blob:sha256:…»"
+        ]
+      },
       {
         "version": "0.5.22",
         "date": "2026-12-17",
@@ -111,39 +121,30 @@
         "items": [
           "Чат больше не застревает с ошибкой «История занята другой записью». Если Seed закрылся или перезапустился прямо во время сохранения чата, на диске оставалась метка незавершённой записи, и все следующие сообщения отклонялись, пока её не удалить вручную. Теперь такая метка снимается сама через минуту."
         ]
-      },
-      {
-        "version": "0.4.11",
-        "date": "2026-12-15",
-        "apply": "restart",
-        "items": [
-          "Windows: пока Seed заменяет себя, на экране его собственное окно обновления: версии, полоса прогресса и шаги «Закрываю Seed → Устанавливаю → Проверяю файлы → Запускаю». Окно закрывается, когда новая версия открылась. Раньше установка шла без окна, а Seed, открытый в это время с ярлыка, выдавал ошибк",
-          "Windows: после замены Seed проверяет, что все файлы на месте, и при необходимости повторяет установку; если и это не помогло, открывает установщик с окном"
-        ]
       }
     ],
-    "publishedAt": "2026-12-17T14:36:15.181Z",
+    "publishedAt": "2026-12-17T15:05:15.448Z",
     "shell": {
       "electron": "44.9.3"
     },
     "assets": {
       "darwin-arm64": {
         "update": {
-          "name": "Seed-update-0.5.22-20261217.173518-darwin-arm64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.22/Seed-update-0.5.22-20261217.173518-darwin-arm64.seedupdate",
-          "sha256": "b6035723b2d35967cbd68e8f3d41ff27d54180c44bdc53129a55753e12e8fbc6",
-          "size": 76324260,
-          "build": "20261217.173518"
+          "name": "Seed-update-0.5.23-20261217.180431-darwin-arm64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.23/Seed-update-0.5.23-20261217.180431-darwin-arm64.seedupdate",
+          "sha256": "8ee13e8abcf452b9a7bc2fe27ebf9e2ac7b896ce7f49a3537623cbdd6f4893e8",
+          "size": 76323081,
+          "build": "20261217.180431"
         },
         "installer": {
-          "name": "Seed-0.5.22-mac-arm64.dmg",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.22/Seed-0.5.22-mac-arm64.dmg"
+          "name": "Seed-0.5.23-mac-arm64.dmg",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.23/Seed-0.5.23-mac-arm64.dmg"
         },
         "full": {
-          "name": "Seed-0.5.22-mac-arm64.zip",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.22/Seed-0.5.22-mac-arm64.zip",
-          "sha256": "9b0c60810d3cdacadfc61d5ac8f77965d0e94df8fda8b6434ef61d3f4e720979",
-          "size": 158865747,
+          "name": "Seed-0.5.23-mac-arm64.zip",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.23/Seed-0.5.23-mac-arm64.zip",
+          "sha256": "83d3bf7d4a784b5e16efbd795965459892a4ff1e32d10dee835f7bce9ce32980",
+          "size": 158868917,
           "shell": {
             "electron": "44.9.3",
             "id": "ba75cc6ee978e30a76ccc9fb185795a6",
@@ -153,21 +154,21 @@
       },
       "win32-x64": {
         "update": {
-          "name": "Seed-update-0.5.22-20261217.173541-win32-x64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.22/Seed-update-0.5.22-20261217.173541-win32-x64.seedupdate",
-          "sha256": "7ce69c0b5ec4e97a52eb842469c85e7323721abe0feeaba82dd3b78061e93052",
-          "size": 70402545,
-          "build": "20261217.173541"
+          "name": "Seed-update-0.5.23-20261217.180449-win32-x64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.23/Seed-update-0.5.23-20261217.180449-win32-x64.seedupdate",
+          "sha256": "114a9789a2a975a242fbf15e5da7878eeddc32517d98382db1ee98a76f0a1d03",
+          "size": 70395450,
+          "build": "20261217.180449"
         },
         "installer": {
-          "name": "Seed-Setup-0.5.22-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.22/Seed-Setup-0.5.22-win-x64.exe"
+          "name": "Seed-Setup-0.5.23-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.23/Seed-Setup-0.5.23-win-x64.exe"
         },
         "full": {
-          "name": "Seed-Setup-0.5.22-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.22/Seed-Setup-0.5.22-win-x64.exe",
-          "sha256": "2f1ce90acba8d96dda1c5274305a55293ea7fa6abb78f0b5d6b1400f7a7efd46",
-          "size": 144622703,
+          "name": "Seed-Setup-0.5.23-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.23/Seed-Setup-0.5.23-win-x64.exe",
+          "sha256": "53704ad396995168a88c98b610149a8bf4bd8c99bb37f146891bd45e483318cf",
+          "size": 144625276,
           "shell": {
             "electron": "44.9.3",
             "id": "ba75cc6ee978e30a76ccc9fb185795a6",
