@@ -2,11 +2,21 @@
   "format": 1,
   "repo": "Izurika-rizuyo/seed",
   "latest": {
-    "version": "0.5.31",
-    "build": "20261218.134725",
-    "notes": "Новое устройство, которое уже загружает проект, подхватывает снимок, если другое устройство записало его во время загрузки: журнал, который снимок покрывает, больше не скачивается часть за частью\nБольшие части журнала скачиваются небольшими партиями, и счётчик загрузки движется: раньше одна партия могла весить больше гигабайта, и до её конца прогресс стоял на месте\nВ настройках обновления одна версия — та, что работает. Версия установщика показывается только как пояснение: обновления ставятся поверх него, переустанавливать Seed не нужно",
+    "version": "0.5.32",
+    "build": "20261218.145343",
+    "notes": "Общий чат, который выполняется на другом устройстве, больше не зависает «в работе». Видно, на каком устройстве он идёт, а «Остановить» и ответы на разрешения и вопросы агента передаются туда\nЕсли то устройство заснуло, закрылось или перезапустилось, чат показан прерванным: его можно продолжить здесь, убрать в архив или удалить. Так же освобождаются чаты, которые зависли до обновления\nЧтобы видеть запуски другого устройства и управлять ими, Seed нужно обновить на обоих устройствах",
     "apply": "restart",
     "changelog": [
+      {
+        "version": "0.5.32",
+        "date": "2026-12-18",
+        "apply": "restart",
+        "items": [
+          "Общий чат, который выполняется на другом устройстве, больше не зависает «в работе». Видно, на каком устройстве он идёт, а «Остановить» и ответы на разрешения и вопросы агента передаются туда",
+          "Если то устройство заснуло, закрылось или перезапустилось, чат показан прерванным: его можно продолжить здесь, убрать в архив или удалить. Так же освобождаются чаты, которые зависли до обновления",
+          "Чтобы видеть запуски другого устройства и управлять ими, Seed нужно обновить на обоих устройствах"
+        ]
+      },
       {
         "version": "0.5.31",
         "date": "2026-12-18",
@@ -96,67 +106,58 @@
         "items": [
           "Стенд, где агент проверяет плагины, теперь запускается и в установленном Seed. Раньше он искал сервер разработки, которого в приложении никогда не было, и молча падал; теперь показывает готовый интерфейс, а если всё же упадёт — скажет, чего ему не хватило"
         ]
-      },
-      {
-        "version": "0.5.12",
-        "date": "2026-12-16",
-        "apply": "restart",
-        "items": [
-          "Обновление больше не замирает на «100 %» с видом, будто всё уже случилось. После загрузки Seed честно говорит, чем занят: распаковывает, проверяет файлы, готовит установку. А загрузку, которая встала, заканчивает понятной ошибкой, а не вечным ожиданием",
-          "Codex на Windows больше не открывает окно консоли на каждый свой шаг. Его запускалка из npm считала, что лишнее чёрное окно никому не помешает; Seed с этим не согласен и теперь запускает Codex сам, скрыто, вместе со всеми его командами"
-        ]
       }
     ],
-    "publishedAt": "2026-12-18T10:48:12.615Z",
+    "publishedAt": "2026-12-18T11:58:53.893Z",
     "shell": {
       "electron": "44.9.3"
     },
     "assets": {
       "darwin-arm64": {
         "update": {
-          "name": "Seed-update-0.5.31-20261218.134657-darwin-arm64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.31/Seed-update-0.5.31-20261218.134657-darwin-arm64.seedupdate",
-          "sha256": "de8d16f63454eb50c816fb667607b0cd19925794a8a2e6d8ff361e2491f27729",
-          "size": 76361866,
-          "build": "20261218.134657"
+          "name": "Seed-update-0.5.32-20261218.145216-darwin-arm64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.32/Seed-update-0.5.32-20261218.145216-darwin-arm64.seedupdate",
+          "sha256": "fb63ed675547ff312a2e8bcb007154ec58c751a49bb8ba2bcd91ce5d168a9654",
+          "size": 76398317,
+          "build": "20261218.145216"
         },
         "installer": {
-          "name": "Seed-0.5.31-mac-arm64.dmg",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.31/Seed-0.5.31-mac-arm64.dmg"
+          "name": "Seed-0.5.32-mac-arm64.dmg",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.32/Seed-0.5.32-mac-arm64.dmg"
         },
         "full": {
-          "name": "Seed-0.5.31-mac-arm64.zip",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.31/Seed-0.5.31-mac-arm64.zip",
-          "sha256": "0d89edd9c02c68e9da6e3a515387d91fcc8d1046ea73553d2d7b10305ee6e0de",
-          "size": 158903305,
+          "name": "Seed-0.5.32-mac-arm64.zip",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.32/Seed-0.5.32-mac-arm64.zip",
+          "sha256": "d47c23cc98084a0443d41087b25aa751b0b22f438a405907747bc2f6db81fd22",
+          "size": 158913836,
           "shell": {
             "electron": "44.9.3",
             "id": "ba75cc6ee978e30a76ccc9fb185795a6",
-            "files": 11609
+            "files": 11610
           }
         }
       },
       "win32-x64": {
         "update": {
-          "name": "Seed-update-0.5.31-20261218.134725-win32-x64.seedupdate",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.31/Seed-update-0.5.31-20261218.134725-win32-x64.seedupdate",
-          "sha256": "59482f2887a9d0f422f787ea28ea31c085041e17d65ea17838430272b62bd821",
-          "size": 70435498,
-          "build": "20261218.134725"
+          "name": "Seed-update-0.5.32-20261218.145343-win32-x64.seedupdate",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.32/Seed-update-0.5.32-20261218.145343-win32-x64.seedupdate",
+          "sha256": "6d1e2cb3448315c48139773d18f8e1462eaef1e1ad73f9b82de394f52b5ba1c0",
+          "size": 70472775,
+          "build": "20261218.145343"
         },
         "installer": {
-          "name": "Seed-Setup-0.5.31-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.31/Seed-Setup-0.5.31-win-x64.exe"
+          "name": "Seed-Setup-0.5.32-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.32/Seed-Setup-0.5.32-win-x64.exe"
         },
         "full": {
-          "name": "Seed-Setup-0.5.31-win-x64.exe",
-          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.31/Seed-Setup-0.5.31-win-x64.exe",
-          "sha256": "08330dd084c7d435bbded939de1c8ceec28e85fbc77447da0226530d9322a102",
-          "size": 144657162,
+          "name": "Seed-Setup-0.5.32-win-x64.exe",
+          "url": "https://github.com/Izurika-rizuyo/seed/releases/download/v0.5.32/Seed-Setup-0.5.32-win-x64.exe",
+          "sha256": "55a009b9cad7063e70433f16765ade9230daf52eb5138f976c098b06d1470e95",
+          "size": 144666324,
           "shell": {
             "electron": "44.9.3",
             "id": "ba75cc6ee978e30a76ccc9fb185795a6",
-            "files": 11610
+            "files": 11611
           }
         }
       }
